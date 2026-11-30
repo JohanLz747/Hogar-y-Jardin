@@ -8,7 +8,7 @@
 }
 
 .btn-comprar, .btn-agregar-carrito {
-    background-color: #008CBA;
+    background-color: #10b999;
     color: #ffffff;
     border: none;
     padding: 10px 16px;
@@ -21,7 +21,7 @@
 }
 
 .btn-comprar:hover, .btn-agregar-carrito:hover {
-    background-color: #005f7f;
+    background-color: #10b999;
 }
 
 /* Tabla de la Página 14 (Carrito) */
