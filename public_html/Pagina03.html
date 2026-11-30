@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Ubicación de nuestro Showroom Principal y horarios de atención - Hogar y Jardín Arequipa.">
+        <title>Hogar y Jardín - Página 03 (Ubicación)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/footer.css">
+        <style>
+            .grid-ubicacion {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 25px;
+                margin: 25px 0;
+            }
+
+            .tarjeta-sede {
+                background: #ffffff;
+                border-left: 5px solid #008CBA;
+                border-top: 1px solid #cbd5e1;
+                border-right: 1px solid #cbd5e1;
+                border-bottom: 1px solid #cbd5e1;
+                border-radius: 10px;
+                padding: 25px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            }
+
+            .tarjeta-sede h3 {
+                color: #0f172a;
+                margin-top: 0;
+                margin-bottom: 12px;
+                font-size: 1.2rem;
+            }
+
+            .tarjeta-sede p {
+                margin: 8px 0;
+                color: #475569;
+                font-size: 0.95rem;
+            }
+
+            .mapa-contenedor {
+                width: 100%;
+                height: 430px;
+                border-radius: 10px;
+                overflow: hidden;
+                border: 2px solid #cbd5e1;
+                margin-top: 15px;
+            }
+
+            .mapa-contenedor iframe {
+                width: 100%;
+                height: 100%;
+                border: 0;
+            }
+
+            .btn-como-llegar {
+                display: inline-block;
+                margin-top: 15px;
+                background-color: #10b981;
+                color: #ffffff;
+                padding: 12px 22px;
+                border-radius: 6px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: background-color 0.25s ease;
+            }
+
+            .btn-como-llegar:hover {
+                background-color: #059669;
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- CINTA DE ANUNCIOS SUPERIOR -->
+        <div class="cinta">
+            <span class="cinta-texto">Visítanos en nuestro Showroom Principal en Arequipa · Estacionamiento gratuito para clientes.</span>
+        </div>
+
+        <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN (100% ANCHO) -->
+        <header>
+            <div class="contenedor encabezado">
+                <h1>Nuestra Ubicación</h1>
+                <p class="subtitulo">Encuentra nuestras tiendas físicas, puntos de retiro y horarios de atención</p>
+            </div>
+
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL EXCLUSIVO DE UBICACIÓN -->
+        <main class="contenedor">
+
+            <!-- TARJETAS DE SEDES Y HORARIOS -->
+            <section class="grid-ubicacion">
+                <article class="tarjeta-sede">
+                    <h3>📍 Showroom Principal — Yanahuara</h3>
+                    <p><strong>Dirección:</strong> Av. Ejército 710, Yanahuara, Arequipa</p>
+                    <p><strong>Referencia:</strong> A dos cuadras de la Plaza de Yanahuara</p>
+                    <p><strong>Horario:</strong> Lunes a Sábado de 9:00 a.m. a 8:00 p.m.</p>
+                    <p><strong>Servicios:</strong> Exhibición completa, asesoría de medidas y retiro en tienda.</p>
+                </article>
+
+                <article class="tarjeta-sede">
+                    <h3>📦 Almacén Central y Punto de Retiro</h3>
+                    <p><strong>Dirección:</strong> Av. Parra 345, Cercado, Arequipa</p>
+                    <p><strong>Referencia:</strong> Frente al parque industrial</p>
+                    <p><strong>Horario:</strong> Lunes a Viernes de 8:30 a.m. a 6:00 p.m.</p>
+                    <p><strong>Servicios:</strong> Despacho de pedidos voluminosos y envíos a provincia.</p>
+                </article>
+
+                <article class="tarjeta-sede">
+                    <h3>📞 Canales de Atención Directa</h3>
+                    <p><strong>Central Telefónica:</strong> (054) 482-910</p>
+                    <p><strong>WhatsApp Ventas:</strong> +51 958 412 390</p>
+                    <p><strong>Correo:</strong> ventas@hogaryjardin.pe</p>
+                    <p><strong>Cobertura Delivery:</strong> Todo Arequipa Metropolitana en 24h.</p>
+                </article>
+            </section>
+
+            <!-- MAPA INTERACTIVO -->
+            <section class="seccion-tarjeta" style="text-align:center;">
+                <h2>Mapa Interactivo de Llegada</h2>
+                <p>Ubica nuestra sede principal en Arequipa y planifica tu ruta en tiempo real.</p>
+
+                <div class="mapa-contenedor">
+                    <iframe src="https://maps.google.com/maps?q=Av.%20Ejercito%20710%2C%20Arequipa%2C%20Peru&output=embed" title="Mapa de ubicación de Hogar y Jardín" loading="lazy" allowfullscreen></iframe>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Av.+Ejercito+710+Arequipa+Peru" target="_blank" rel="noopener" class="btn-como-llegar">
+                    🗺️ Abrir Ruta en Google Maps
+                </a>
+            </section>
+
+        </main>
+
+        <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Ubicación de Tiendas</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina11.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+
+        <!-- SCRIPTS MODULARES -->
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+        <script src="Scripts/checkout.js"></script>
+        <script src="js/poo.js"></script>
+    </body>
+</html>

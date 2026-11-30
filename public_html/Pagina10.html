@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hogar y Jardín - Página 10 (Ofertas Especiales)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css"> 
+        <link rel="stylesheet" href="css/footer.css">
+        <style>
+            .grid-ofertas {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 25px;
+                max-width: 1200px;
+                margin: 30px auto;
+                padding: 0 20px;
+            }
+            .card-oferta {
+                background: #fff;
+                border: 2px solid #fecdd3;
+                border-radius: 12px;
+                padding: 20px;
+                text-align: center;
+                position: relative;
+                transition: transform 0.3s ease;
+            }
+            .card-oferta:hover {
+                transform: translateY(-6px);
+                border-color: #e11d48;
+            }
+            .etiqueta-descuento {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                background: #e11d48;
+                color: #fff;
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 20px;
+                font-size: 0.85rem;
+            }
+            .precio-antes {
+                text-decoration: line-through;
+                color: #94a3b8;
+                font-size: 0.95rem;
+                margin: 5px 0 0 0;
+            }
+            .precio-oferta {
+                color: #e11d48;
+                font-size: 1.35rem;
+                font-weight: bold;
+                margin: 4px 0 12px 0;
+            }
+            .btn-oferta {
+                background: #008CBA;
+                color: #fff;
+                border: none;
+                padding: 10px 16px;
+                border-radius: 6px;
+                font-weight: bold;
+                cursor: pointer;
+                width: 100%;
+            }
+            .btn-oferta:hover {
+                background: #005f7f;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="cinta"><span class="cinta-texto">¡Cierra Puertas Hogar y Jardín! Hasta 30% de descuento en productos seleccionados.</span></div>
+        <header>
+            <div class="encabezado">
+                <h1>Ofertas y Liquidación de Temporada</h1>
+                <p class="subtitulo">Precios especiales por tiempo limitado directo a tu carrito</p>
+
+            </div>
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="grid-ofertas">
+
+                <article class="card-oferta">
+                    <span class="etiqueta-descuento">-25% DTO</span>
+                    <img src="imagenes/alfombrablue.jpg" alt="Alfombra Azul Marino" style="height:170px; width:100%; object-fit:cover;">
+                    <h3>Alfombra Azul Marino</h3>
+                    <p>Ideal para salas modernas y comedores amplios.</p>
+                    <p class="precio-antes">Antes: S/. 250.00</p>
+                    <p class="precio-oferta">Ahora: S/. 190.00</p>
+                    <button type="button" class="btn-oferta" onclick="agregarProducto('A03')">+ Añadir Oferta al Carrito</button>
+                </article>
+
+                <article class="card-oferta">
+                    <span class="etiqueta-descuento">-20% DTO</span>
+                    <img src="imagenes/cortinablack.jpg" alt="Cortina Blackout Total" style="height:170px; width:100%; object-fit:cover;">
+                    <h3>Cortina Blackout Total</h3>
+                    <p>Aislamiento térmico y oscuridad total para dormitorios.</p>
+                    <p class="precio-antes">Antes: S/. 180.00</p>
+                    <p class="precio-oferta">Ahora: S/. 145.00</p>
+                    <button type="button" class="btn-oferta" onclick="agregarProducto('T02')">+ Añadir Oferta al Carrito</button>
+                </article>
+
+                <article class="card-oferta">
+                    <span class="etiqueta-descuento">-30% DTO</span>
+                    <img src="imagenes/espejoazulefecto.jpg" alt="Espejo Geométrico Azul" style="height:170px; width:100%; object-fit:cover;">
+                    <h3>Espejo Geométrico Azul</h3>
+                    <p>Marco biselado decorativo para recibidores.</p>
+                    <p class="precio-antes">Antes: S/. 265.00</p>
+                    <p class="precio-oferta">Ahora: S/. 185.00</p>
+                    <button type="button" class="btn-oferta" onclick="agregarProducto('E04')">+ Añadir Oferta al Carrito</button>
+                </article>
+
+                <article class="card-oferta">
+                    <span class="etiqueta-descuento">-15% DTO</span>
+                    <img src="imagenes/almoyellow.jpg" alt="Cojín Mostaza Cálido" style="height:170px; width:100%; object-fit:cover;">
+                    <h3>Cojín Mostaza Cálido</h3>
+                    <p>Funda lavable con cierre invisible y relleno hipoalergénico.</p>
+                    <p class="precio-antes">Antes: S/. 60.00</p>
+                    <p class="precio-oferta">Ahora: S/. 50.00</p>
+                    <button type="button" class="btn-oferta" onclick="agregarProducto('C04')">+ Añadir Oferta al Carrito</button>
+                </article>
+            </div>
+        </main>
+
+        <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+
+                <!-- COLUMNA 1: IDENTIDAD Y REDES SOCIALES -->
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: CATEGORÍAS DEL CATÁLOGO (ENLACES INTERNOS) -->
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 3: ATENCIÓN AL CLIENTE Y POLÍTICAS -->
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Pedidos y Ubicación</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina03.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 4: CONTACTO Y MEDIOS DE PAGO -->
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BARRA INFERIOR DE DERECHOS DE AUTOR -->
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+        <script src="js/poo.js"></script>
+        <script src="Scripts/checkout.js"></script>
+    </body>
+</html>

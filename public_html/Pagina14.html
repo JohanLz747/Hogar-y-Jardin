@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Carrito de Compras y Caja Registradora - Hogar y Jardín">
+        <title>Hogar y Jardín - Página 14 (Carrito de Compras)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css">
+        <link rel="stylesheet" href="css/footer.css">
+        <link rel="stylesheet" href="css/crud.css">
+    </head>
+    <body>
+
+        <!-- CINTA DE ANUNCIOS SUPERIOR -->
+        <div class="cinta">
+            <span class="cinta-texto">Caja Registradora Digital · Obtén 10% de descuento desde S/. 300 y 15% desde S/. 800.</span>
+        </div>
+
+        <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN (100% ANCHO) -->
+        <header>
+            <div class="contenedor encabezado">
+                <h1>Carrito de Compras y Facturación</h1>
+                <p class="subtitulo">Gestiona tus productos seleccionados y calcula tu orden final</p>
+            </div>
+
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL DEL CARRITO -->
+        <main id="contenedor-carrito-pagina14" class="contenedor">
+
+            <!-- SELECTOR RÁPIDO ALIMENTADO POR LA MATRIZ 2D (datos.js) -->
+            <section class="seccion-tarjeta" style="display:flex; gap:15px; flex-wrap:wrap; align-items:center;">
+                <label for="select-productos-matriz" style="font-weight:bold; color:#0f172a;">Añadir producto rápido desde catálogo:</label>
+                <select id="select-productos-matriz" style="padding:10px; border-radius:6px; border:1px solid #cbd5e1; flex:1; min-width:250px; font-size:0.95rem;"></select>
+                <button type="button" onclick="agregarDesdeSelect()" style="background-color:#008CBA; color:#ffffff; border:none; padding:11px 20px; border-radius:6px; font-weight:bold; cursor:pointer;">+ Agregar a la Lista</button>
+            </section>
+
+            <!-- TABLA DINÁMICA DE PRODUCTOS SELECCIONADOS -->
+            <section class="seccion-tarjeta">
+                <h2>Detalle de Productos Seleccionados</h2>
+                <div style="overflow-x:auto;">
+                    <table class="tabla-caja">
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Producto</th>
+                                <th>Categoría</th>
+                                <th>Precio Unit.</th>
+                                <th>Cantidad</th>
+                                <th>Subtotal</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla-carrito-body"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- RESUMEN FINANCIERO Y BOTONES DE ACCIÓN -->
+            <section class="seccion-tarjeta" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
+                <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                    <a href="Pagina05.html" style="background-color:#0f172a; color:#ffffff; padding:12px 18px; border-radius:6px; text-decoration:none; font-weight:bold;">← Seguir Comprando</a>
+                    <button type="button" onclick="vaciarTodoElCarrito()" style="background-color:#64748b; color:#ffffff; border:none; padding:12px 20px; border-radius:6px; font-weight:bold; cursor:pointer;">Vaciar Carrito</button>
+                    <button type="button" onclick="finalizarCompraInteractiva()" style="background-color:#10b981; color:#ffffff; border:none; padding:12px 24px; border-radius:6px; font-weight:bold; cursor:pointer;">Procesar Compra</button>
+                </div>
+                <div id="resumen-financiero" style="text-align:right; min-width:260px;"></div>
+            </section>
+
+        </main>
+
+        <!-- VENTANA FLOTANTE (MODAL) PARA LA BOLETA FINAL -->
+        <div id="modal-boleta" class="modal-fondo">
+            <div class="modal-contenido">
+                <h2 style="margin-top:0; color:#008CBA; border-bottom:2px solid #e2e8f0; padding-bottom:10px;">Comprobante de Pedido Generado</h2>
+                <div id="detalle-boleta-modal" style="margin:20px 0; line-height:1.8;"></div>
+                <button type="button" onclick="cerrarModalBoleta()" style="background-color:#333333; color:#ffffff; border:none; padding:12px 20px; border-radius:6px; width:100%; font-weight:bold; cursor:pointer;">Cerrar Ventana</button>
+            </div>
+        </div>
+
+        <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                        <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Pedidos y Ubicación</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina03.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+
+        <!-- SCRIPTS MODULARES EN ORDEN DE DEPENDENCIA -->
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/poo.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/checkout.js"></script>
+        <script src="Scripts/crud.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+
+    </body>
+</html>

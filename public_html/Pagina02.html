@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hogar y Jardín - Página 02 (Quiénes Somos)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css">
+        <link rel="stylesheet" href="css/footer.css"> 
+
+        <style>
+            .seccion-historia {
+                background-color: #ffffff;
+                border: 1px solid #cbd5e1;
+                border-radius: 10px;
+                padding: 30px;
+                margin: 25px 0;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            }
+
+
+
+            .caja-mision, .caja-vision {
+                flex: 1 1 300px;
+                background-color: #f8fafc;
+                border-left: 5px solid #008CBA;
+                padding: 20px 25px;
+                border-radius: 6px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            }
+
+            .caja-mision h3, .caja-vision h3 {
+                color: #0f172a;
+                margin-top: 0;
+                margin-bottom: 10px;
+            }
+
+            .contenedor-valores {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 20px;
+                margin-top: 20px;
+            }
+
+            .tarjeta-valor {
+                background-color: #ffffff;
+                border: 2px dashed #94a3b8;
+                padding: 20px;
+                border-radius: 8px;
+                text-align: center;
+                transition: transform 0.3s ease, border-color 0.3s ease;
+            }
+
+            .tarjeta-valor:hover {
+                transform: translateY(-5px);
+                border-color: #008CBA;
+            }
+
+            .tarjeta-valor h4 {
+                color: #008CBA;
+                margin: 0 0 10px 0;
+                font-size: 1.1rem;
+            }
+
+            .tarjeta-valor p {
+                color: #475569;
+                font-size: 0.9rem;
+                margin: 0;
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- CINTA DE ANUNCIOS SUPERIOR -->
+        <div class="cinta">
+            <span class="cinta-texto">¡Bienvenidos a Hogar y Jardín! Descubre ideas y ofertas para tu casa.</span>
+        </div>
+
+        <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN PRINCIPAL -->
+        <header>
+            <div class="contenedor encabezado">
+                <h1>Quiénes Somos</h1>
+                <p class="subtitulo">Pasión y dedicación transformando hogares desde hace más de 10 años</p>
+            </div>
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="contenedor">
+
+            <!-- RESEÑA HISTÓRICA DE LA TIENDA -->
+            <section class="seccion-historia">
+                <h2>Nuestra Historia</h2>
+                <p><strong>Hogar y Jardín</strong> nació con la visión de acercar soluciones decorativas funcionales, modernas y accesibles a cada familia[cite: 1]. Lo que comenzó como un pequeño taller de asesoría en textiles e iluminación se ha consolidado hoy como un catálogo referente en transformar cada rincón de la casa[cite: 1].</p>
+                <p>Creemos firmemente que cada espacio refleja la personalidad de quienes lo habitan. Por eso, seleccionamos cuidadosamente nuestros textiles, accesorios de cocina, marcos decorativos y piezas para comedor asegurando la máxima durabilidad y confort[cite: 1].</p>
+            </section>
+
+            <!-- MISIÓN Y VISIÓN (MODELO DE CAJAS EN FLEXBOX) -->
+            <section>
+                <h2>Propósito Institucional</h2>
+                <div class="contenedor-mision-vision">
+                    <article class="caja-mision">
+                        <h3>Nuestra Misión</h3>
+                        <p>Brindar productos de decoración y ambientación para el hogar de alta calidad, combinando confort, estilo y practicidad para crear espacios cálidos y acogedores[cite: 1].</p>
+                    </article>
+                    <article class="caja-vision">
+                        <h3>Nuestra Visión</h3>
+                        <p>Ser la plataforma líder en soluciones decorativas para el hogar en la región, reconocida por la innovación en nuestros diseños y la atención personalizada[cite: 1].</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- VALORES DE LA EMPRESA (MODELO DE CAJAS EN GRID) -->
+            <section class="seccion-historia">
+                <h2>Valores que nos Definen</h2>
+                <div class="contenedor-valores">
+                    <div class="tarjeta-valor">
+                        <h4>Calidad Garantizada</h4>
+                        <p>Selección rigurosa de materiales resistentes y duraderos[cite: 1].</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <h4>Diseño Vanguardista</h4>
+                        <p>Tendencias en colores y texturas adaptadas a tu vida[cite: 1].</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <h4>Compromiso</h4>
+                        <p>Atención directa y asesoramiento en cada proyecto de tu casa[cite: 1].</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <h4>Sostenibilidad</h4>
+                        <p>Promoción de insumos responsables con el medio ambiente[cite: 1].</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PIE DE PÁGINA NAVEGABLE -->
+            <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+
+        </main>
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+
+                <!-- COLUMNA 1: IDENTIDAD Y REDES SOCIALES -->
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: CATEGORÍAS DEL CATÁLOGO (ENLACES INTERNOS) -->
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 3: ATENCIÓN AL CLIENTE Y POLÍTICAS -->
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Pedidos y Ubicación</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina03.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 4: CONTACTO Y MEDIOS DE PAGO -->
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BARRA INFERIOR DE DERECHOS DE AUTOR -->
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+        <script src="Scripts/checkout.js"></script>
+        <script src="js/poo.js"></script>
+    </body>
+</html>

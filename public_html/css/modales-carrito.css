@@ -1,0 +1,77 @@
+/*  4. CARRITO DE COMPRAS, BOTONES Y VENTANA FLOTANTE */
+
+.precio-producto {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #059669;
+    margin: 10px 0;
+}
+
+.btn-comprar, .btn-agregar-carrito {
+    background-color: #008CBA;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.25s ease;
+}
+
+.btn-comprar:hover, .btn-agregar-carrito:hover {
+    background-color: #005f7f;
+}
+
+/* Tabla de la Página 14 (Carrito) */
+.tabla-caja {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 20px 0;
+}
+
+.tabla-caja th, .tabla-caja td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-caja th {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.btn-quitar {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Ventana Flotante (Modal) */
+.modal-fondo {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-contenido {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}

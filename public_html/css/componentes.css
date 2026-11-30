@@ -1,0 +1,101 @@
+/* 3. componentes.css - CARRUSEL, CARTILLAS DE PRODUCTOS Y ANIMACIONES*/
+
+/* Tarjetas generales y paneles */
+.seccion-tarjeta, .panel {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    margin: 25px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Cuadrícula de Cartillas de Productos */
+.grid-exhibicion, .productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.caja-grid, .producto, .tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.caja-grid:hover, .producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 140, 186, 0.15);
+    border-color: #008CBA;
+}
+
+.caja-grid img, .producto img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+/* Animación de deslizamiento lateral */
+@keyframes animDeslizamiento {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(0); }
+}
+
+.efecto-deslizamiento {
+    animation: animDeslizamiento 1.2s ease-out;
+}
+
+/* Carrusel automático de Portada */
+.carrusel-contenedor {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    background: #000000;
+}
+
+.carrusel-track {
+    display: flex;
+    width: 300%;
+    animation: rotarCarrusel 12s infinite ease-in-out;
+}
+
+.carrusel-slide {
+    width: 33.333%;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.carrusel-slide img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.carrusel-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@keyframes rotarCarrusel {
+    0%, 28% { transform: translateX(0); }
+    33%, 61% { transform: translateX(-33.333%); }
+    66%, 95% { transform: translateX(-66.666%); }
+    100% { transform: translateX(0); }
+}

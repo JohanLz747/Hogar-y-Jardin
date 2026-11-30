@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hogar y Jardín - Página 11 (Preguntas Frecuentes)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css"> 
+        <link rel="stylesheet" href="css/footer.css">
+
+        <style>
+            .contenedor-faq {
+                max-width: 100%;
+                margin: 45px auto;
+                padding: 30px 25px;
+                background: #ffffff;
+                border-radius: 10px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            }
+            .titulo-faq-estilo {
+                text-align: center;
+                color: #008CBA;
+                font-size: 1.8rem;
+                letter-spacing: 6px;
+                text-transform: uppercase;
+                padding-bottom: 15px;
+                border-bottom: 2px solid #008CBA;
+                margin-bottom: 35px;
+            }
+            .fila-faq {
+                border-bottom: 1px solid #e2e8f0;
+            }
+            .boton-fila-faq {
+                width: 100%;
+                background: #ffffff;
+                border: none;
+                padding: 20px 15px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                font-size: 0.95rem;
+                font-weight: bold;
+                color: #334155;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                cursor: pointer;
+                transition: background-color 0.2s;
+            }
+            .boton-fila-faq:hover {
+                background-color: #f8fafc;
+                color: #008CBA;
+            }
+            .flecha-faq {
+                color: #008CBA;
+                font-size: 1.3rem;
+                font-weight: bold;
+                transition: transform 0.3s ease;
+            }
+            .contenido-fila-faq {
+                display: none;
+                padding: 0 15px 20px 15px;
+                color: #475569;
+                font-size: 0.95rem;
+                line-height: 1.6;
+            }
+            .fila-faq.abierta .contenido-fila-faq {
+                display: block;
+            }
+            .fila-faq.abierta .flecha-faq {
+                transform: rotate(90deg);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="cinta"><span class="cinta-texto">Centro de Ayuda Hogar y Jardín · Resolvemos tus consultas</span></div>
+        <header>
+            <div class="contenedor encabezado">
+                <h1>Centro de Atención al Cliente</h1>
+                <p class="subtitulo">Información transparente sobre compras, envíos y garantías</p>
+            </div>
+
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="contenedor-faq">
+            <h2 class="titulo-faq-estilo">PREGUNTAS FRECUENTES</h2>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>COMPRAR EN HOGARYJARDIN.PE</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Navega por nuestras categorías de alfombras, cortinas, cojines o decoración, haz clic en "+ Añadir al Carrito" y finaliza tu orden desde el carrito verificando los descuentos aplicados automáticamente.
+                </div>
+            </div>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>NUESTROS MEDIOS DE PAGO</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Aceptamos pagos contra entrega en tienda, transferencias bancarias (BCP, Interbank, BBVA), Yape, Plin y todas las tarjetas de débito o crédito en nuestro showroom principal.
+                </div>
+            </div>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>NUESTROS PRECIOS Y PROMOCIONES</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Todos nuestros precios incluyen IGV (18%). Además, nuestro sistema otorga un 10% de descuento automático en compras mayores a S/. 300.00 y un 15% en compras superiores a S/. 800.00.
+                </div>
+            </div>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>SERVICIO DE DESPACHO A DOMICILIO</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Realizamos entregas rápidas en toda la ciudad de Arequipa (costo fijo S/. 15.00) en un plazo de 24 a 48 horas hábiles, y envíos embalados a nivel nacional (S/. 35.00).
+                </div>
+            </div>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>SERVICIO DE RETIRO EN TIENDA</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Puedes seleccionar "Recojo en Tienda" sin costo adicional al procesar tu carrito y retirar tus productos 2 horas después de confirmada tu orden.
+                </div>
+            </div>
+
+            <div class="fila-faq">
+                <button type="button" class="boton-fila-faq" onclick="abrirCerrarFaq(this)">
+                    <span>CAMBIOS, DEVOLUCIONES Y GARANTÍAS</span>
+                    <span class="flecha-faq">&rsaquo;</span>
+                </button>
+                <div class="contenido-fila-faq">
+                    Cuentas con hasta 15 días calendario para solicitar cambios de medida o color presentando tu comprobante de compra y el producto en su empaque original.
+                </div>
+            </div>
+        </main>
+
+        <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+
+                <!-- COLUMNA 1: IDENTIDAD Y REDES SOCIALES -->
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: CATEGORÍAS DEL CATÁLOGO (ENLACES INTERNOS) -->
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 3: ATENCIÓN AL CLIENTE Y POLÍTICAS -->
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Pedidos y Ubicación</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina03.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 4: CONTACTO Y MEDIOS DE PAGO -->
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BARRA INFERIOR DE DERECHOS DE AUTOR -->
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+        <script src="datos.js"></script>
+        <script src="navegacion.js"></script>
+        <script src="carrito.js"></script>
+        <script src="usuarios.js"></script>
+        <script src="js/poo.js"></script>
+        <script>
+                    function abrirCerrarFaq(boton) {
+                        const fila = boton.parentElement;
+                        fila.classList.toggle("abierta");
+                    }
+        </script>
+    </body>
+</html> 

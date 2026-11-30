@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hogar y Jardín - Página 08 (Cortinas y Visillos)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css"> 
+        <link rel="stylesheet" href="css/footer.css">
+        <style>
+            .grid-exhibicion {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 25px;
+                padding: 20px 0;
+            }
+
+            .caja-grid {
+                background-color: #ffffff;
+                border: 1px solid #cbd5e1;
+                border-radius: 12px;
+                padding: 20px;
+                text-align: center;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                transition: transform 0.4s ease, box-shadow 0.4s ease;
+            }
+
+            .caja-grid:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 12px 25px rgba(0, 140, 186, 0.15);
+                border-color: #008CBA;
+            }
+
+            .hero-imagen {
+                width: 100%;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 8px;
+                margin-bottom: 12px;
+            }
+
+            .caja-grid h3 {
+                color: #0f172a;
+                margin: 10px 0 6px 0;
+                font-size: 1.15rem;
+            }
+
+            .caja-grid p {
+                color: #475569;
+                font-size: 0.9rem;
+                margin: 0 0 10px 0;
+                flex-grow: 1;
+            }
+
+            .precio-producto {
+                font-size: 1.15rem;
+                font-weight: bold;
+                color: #059669;
+                margin: 8px 0 12px 0;
+            }
+
+            .btn-agregar {
+                background-color: #008CBA;
+                color: #ffffff;
+                border: none;
+                padding: 10px 16px;
+                border-radius: 6px;
+                font-weight: bold;
+                cursor: pointer;
+                width: 100%;
+                transition: background-color 0.25s ease;
+            }
+
+            .btn-agregar:hover {
+                background-color: #005f7f;
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- CINTA DE ANUNCIOS SUPERIOR -->
+        <div class="cinta">
+            <span class="cinta-texto">¡Bienvenidos a Hogar y Jardín! Descubre ideas y ofertas para tu casa.</span>
+        </div>
+
+        <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+        <header>
+            <div class="encabezado">
+                <h1>Cortinas y Visillos</h1>
+                <p class="subtitulo">Control de luz, privacidad y elegancia textil para tus ambientes</p>
+            </div>
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="contenedor">
+            <section class="panel" style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:20px; margin:20px 0;">
+                <h2>Catálogo de Cortinas y Paneles</h2>
+                <p>Explora nuestros 12 modelos de cortinas diseñados para complementar la decoración y regular la iluminación natural.</p>
+            </section>
+
+            <section class="grid-exhibicion">
+
+                <!-- 1 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortiangreenn.jpg" alt="Cortina Verde Botánico">
+                    <h3>Cortina Verde Botánico</h3>
+                    <p>Aporta frescura y un toque natural a tus salas y estancias.</p>
+                    <div class="precio-producto">S/. 110.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T01')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 2 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinablack.jpg" alt="Cortina Blackout Total">
+                    <h3>Cortina Blackout Total</h3>
+                    <p>Bloqueo de luz del 100% para un descanso sin interrupciones.</p>
+                    <div class="precio-producto">S/. 145.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T02')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 3 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinablue.jpg" alt="Cortina Azul Oceánico">
+                    <h3>Cortina Azul Oceánico</h3>
+                    <p>Tonos serenos ideales para recámara principal o estudio.</p>
+                    <div class="precio-producto">S/. 125.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T03')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 4 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinabrown.jpg" alt="Cortina Estilo Rústico">
+                    <h3>Cortina Estilo Rústico</h3>
+                    <p>Textura pesada que otorga distinción y calidez al hogar.</p>
+                    <div class="precio-producto">S/. 135.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T04')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 5 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinaclasica.jpg" alt="Cortina Clásica Estampada">
+                    <h3>Cortina Clásica Estampada</h3>
+                    <p>Diseños sutiles que combinan perfectamente con muebles de madera.</p>
+                    <div class="precio-producto">S/. 115.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T05')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 6 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinaperla.jpg" alt="Visillo Tono Perla">
+                    <h3>Visillo Tono Perla</h3>
+                    <p>Tela ligera que permite el ingreso de luz natural difusa.</p>
+                    <div class="precio-producto">S/. 85.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T06')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 7 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinarosa.jpg" alt="Cortina Rosa Pastel">
+                    <h3>Cortina Rosa Pastel</h3>
+                    <p>Ambientes tiernos y acogedores para habitaciones juveniles.</p>
+                    <div class="precio-producto">S/. 95.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T07')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 8 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinawhite.jpg" alt="Cortina Blanca Clásica">
+                    <h3>Cortina Blanca Clásica</h3>
+                    <p>Pureza y amplitud visual para cualquier tipo de ventana.</p>
+                    <div class="precio-producto">S/. 90.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T08')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 9 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinablack.jpg" alt="Cortina Doble Panel">
+                    <h3>Cortina Doble Panel</h3>
+                    <p>Combinación de visillo translúcido y tela gruesa protectora.</p>
+                    <div class="precio-producto">S/. 160.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T09')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 10 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinablue.jpg" alt="Cortina Gris Contemporánea">
+                    <h3>Cortina Gris Contemporánea</h3>
+                    <p>Estilo moderno de fácil mantenimiento y gran durabilidad.</p>
+                    <div class="precio-producto">S/. 130.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T10')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 11 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinabrown.jpg" alt="Cortina Beige Minimalista">
+                    <h3>Cortina Beige Minimalista</h3>
+                    <p>Tonos neutros que armonizan con decoraciones cálidas.</p>
+                    <div class="precio-producto">S/. 105.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T11')">+ Añadir al Carrito</button>
+                </div>
+
+                <!-- 12 -->
+                <div class="caja-grid">
+                    <img class="hero-imagen" src="imagenes/cortinaperla.jpg" alt="Visillo con Ojales Metálicos">
+                    <h3>Visillo con Ojales Metálicos</h3>
+                    <p>Fácil instalación y deslizamiento suave sobre barras de acero.</p>
+                    <div class="precio-producto">S/. 95.00</div>
+                    <button type="button" class="btn-agregar" onclick="agregarProducto('T12')">+ Añadir al Carrito</button>
+                </div>
+
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA CORPORATIVO (100% ANCHO DE PANTALLA) -->
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Ubicación de Tiendas</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina11.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+        <script src="Scripts/checkout.js"></script>
+        <script src="js/poo.js"></script>
+    </body>
+</html>

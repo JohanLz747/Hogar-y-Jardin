@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hogar y Jardín - Página 04 (Guía de Medidas)</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/menu.css">
+        <link rel="stylesheet" href="css/componentes.css">
+        <link rel="stylesheet" href="css/modales-carrito.css"> 
+        <link rel="stylesheet" href="css/footer.css">
+        <style>
+            .seccion-medidas {
+                background-color: #ffffff;
+                border: 1px solid #e2e8f0;
+                border-radius: 12px;
+                padding: 2rem; /* Uso de unidades rem */
+                margin: 1.8rem 0;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            }
+
+            .titulo-fluido {
+                font-size: clamp(1.4rem, 3vw, 2.2rem); /* Medida fluida adaptativa */
+                color: #0f172a;
+                margin-top: 0;
+                margin-bottom: 0.8rem;
+            }
+
+            .grid-guias {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 1.5rem;
+                margin-top: 1.5rem;
+            }
+
+            .tarjeta-guia {
+                background-color: #f8fafc;
+                border-top: 4px solid #008CBA;
+                border-radius: 8px;
+                padding: 1.25rem;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            }
+
+            .tarjeta-guia h3 {
+                color: #008CBA;
+                font-size: 1.15rem;
+                margin-top: 0;
+                margin-bottom: 0.5rem;
+            }
+
+            .tarjeta-guia ul {
+                padding-left: 1.2rem;
+                margin: 0.5rem 0;
+                color: #334155;
+                font-size: 0.95rem;
+            }
+
+            .tarjeta-guia li {
+                margin-bottom: 0.4rem;
+            }
+
+            .caja-ejemplo-medida {
+                width: 100%; /* Unidad relativa en porcentaje */
+                background-color: #e0f2fe;
+                border: 2px dashed #0284c7;
+                padding: 1rem;
+                border-radius: 6px;
+                text-align: center;
+                margin-top: 1rem;
+                font-weight: 600;
+                color: #0369a1;
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- CINTA DE ANUNCIOS SUPERIOR -->
+        <div class="cinta">
+            <span class="cinta-texto">¡Bienvenidos a Hogar y Jardín! Descubre ideas y ofertas para tu casa.</span>
+        </div>
+
+        <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN PRINCIPAL -->
+        <header>
+            <div class="contenedor encabezado">
+                <h1>Guía de Medidas del Hogar</h1>
+                <p class="subtitulo">Aprende a elegir las dimensiones ideales para tus espacios antes de comprar</p>
+            </div>
+            <nav class="nav-principal" aria-label="Navegación principal">
+                <button type="button" id="btn-hamburguesa" class="btn-movil-menu">☰ Menú Principal</button>
+                <ul id="lista-menu" class="menu-horizontal">
+                    <li class="dropdown">
+                        <a href="Pagina01.html">Inicio ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina01.html">Portada Principal</a></li>
+                            <li><a href="Pagina02.html">Quiénes Somos</a></li>
+                            <li><a href="Pagina03.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina04.html">Guía de Medidas</a></li>
+                    <li class="dropdown">
+                        <a href="Pagina05.html">Catálogo Hogar ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                            <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                            <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                            <li><a href="Pagina08.html">Cortinas</a></li>
+                            <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                            <li><a href="Pagina15.html">Gestión de Catálogo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pagina10.html" style="background-color:#e11d48;">🔥 Ofertas</a></li>
+                    <li><a href="Pagina11.html">Preguntas Frecuentes</a></li>
+                    <li class="dropdown">
+                        <a id="nav-usuario-estado" href="Pagina12.html">👤 Hola, inicia sesión ▾</a>
+                        <ul class="submenu">
+                            <li><a href="Pagina12.html">Iniciar Sesión</a></li>
+                            <li><a href="Pagina13.html">Crear Cuenta (Registro)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="Pagina14.html" style="background-color:#10b981;">🛒 Carrito (<span id="badge-carrito">0</span>)</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="contenedor">
+
+            <!-- INTRODUCCIÓN A LA GUÍA -->
+            <section class="seccion-medidas">
+                <h2 class="titulo-fluido">¿Cómo calcular el tamaño perfecto?</h2>
+                <p>Comprar textiles y muebles con las proporciones adecuadas garantiza armonía visual y comodidad. Utiliza nuestra guía rápida para tomar decisiones precisas al decorar cada espacio.</p>
+
+                <div class="caja-ejemplo-medida">
+                    Proporción recomendada: La alfombra de tu sala debe sobresalir al menos 20 cm a cada lado del sofá principal.
+                </div>
+            </section>
+
+            <!-- TARJETAS DE GUÍAS DE MEDIDAS -->
+            <section class="grid-guias">
+                <article class="tarjeta-guia">
+                    <h3>1. Alfombras y Tapetes</h3>
+                    <ul>
+                        <li><strong>Salas pequeñas:</strong> 120 cm × 180 cm (centrada bajo la mesa de centro).</li>
+                        <li><strong>Salas medianas:</strong> 160 cm × 230 cm (patas delanteras del sofá sobre la alfombra).</li>
+                        <li><strong>Comedores:</strong> Debe sobresalir 60 cm alrededor de la mesa para mover las sillas con fluidez.</li>
+                    </ul>
+                </article>
+
+                <article class="tarjeta-guia">
+                    <h3>2. Cortinas y Visillos</h3>
+                    <ul>
+                        <li><strong>Ancho ideal:</strong> Multiplica el ancho de la ventana por 1.5 o 2 para lograr pliegues elegantes.</li>
+                        <li><strong>Largo estándar:</strong> La cortina debe rozar el suelo o quedar a 1 cm de distancia.</li>
+                        <li><strong>Soporte/Barra:</strong> Instalar entre 10 cm y 15 cm por encima del marco de la ventana.</li>
+                    </ul>
+                </article>
+
+                <article class="tarjeta-guia">
+                    <h3>3. Cuadros y Espejos</h3>
+                    <ul>
+                        <li><strong>Altura sobre sofás:</strong> Colocar el centro del cuadro a 145 cm - 150 cm del piso.</li>
+                        <li><strong>Separación entre marcos:</strong> Dejar un espacio de 5 cm a 10 cm en composiciones múltiples.</li>
+                        <li><strong>Ancho relativo:</strong> El conjunto de cuadros no debe superar el 75% del ancho del mueble inferior.</li>
+                    </ul>
+                </article>
+            </section>
+
+
+
+        </main>
+        <footer class="footer-tienda">
+            <div class="footer-contenido">
+
+                <div class="footer-columna">
+                    <h3>HOGAR Y JARDÍN</h3>
+                    <p>Especialistas en decoración, textiles y mobiliario para transformar cada espacio de tu casa con estilo, calidad y confort.</p>
+                    <div class="footer-redes">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: CATEGORÍAS DEL CATÁLOGO (ENLACES INTERNOS) -->
+                <div class="footer-columna">
+                    <h4>Nuestras Categorías</h4>
+                    <ul>
+                        <li><a href="Pagina05.html">Alfombras y Tapetes</a></li>
+                        <li><a href="Pagina06.html">Almohadas y Cojines</a></li>
+                        <li><a href="Pagina07.html">Cocina, Comedor y Bar</a></li>
+                        <li><a href="Pagina08.html">Cortinas y Visillos</a></li>
+                        <li><a href="Pagina09.html">Cuadros y Espejos</a></li>
+                        <li><a href="Pagina10.html">Ofertas y Liquidación</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="Pagina11.html">Preguntas Frecuentes (FAQ)</a></li>
+                        <li><a href="Pagina04.html">Guía de Medidas y Tallas</a></li>
+                        <li><a href="Pagina03.html">Pedidos y Ubicación</a></li>
+                        <li><a href="Pagina12.html">Mi Cuenta / Iniciar Sesión</a></li>
+                        <li><a href="Pagina14.html">Ver Carrito de Compras</a></li>
+                        <li><a href="Pagina03.html">📖 Libro de Reclamaciones Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-columna">
+                    <h4>Contacto Directo</h4>
+                    <p>📍 Av. Ejército 710, Yanahuara - Arequipa, Perú</p>
+                    <p>📞 Teléfono / WhatsApp: +51 958 412 390</p>
+                    <p>✉️ ventas@hogaryjardin.pe</p>
+                    <p>🕒 Lun - Sáb: 9:00 a.m. a 8:00 p.m.</p>
+
+                    <div class="footer-pagos">
+                        <strong>Medios de Pago Aceptados:</strong>
+                        <div class="etiquetas-pago">
+                            <span>VISA</span>
+                            <span>MasterCard</span>
+                            <span>Yape</span>
+                            <span>Plin</span>
+                            <span>Transferencia</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Hogar y Jardín S.A.C.</strong> — RUC: 20608451921. Todos los derechos reservados.</p>
+                <p class="footer-legales">
+                    <a href="Pagina11.html">Términos y Condiciones</a> | 
+                    <a href="Pagina11.html">Política de Privacidad</a> | 
+                    <a href="Pagina11.html">Política de Cambios y Devoluciones</a>
+                </p>
+            </div>
+        </footer>
+        <script src="Scripts/datos.js"></script>
+        <script src="Scripts/navegacion.js"></script>
+        <script src="Scripts/carrito.js"></script>
+        <script src="Scripts/usuarios.js"></script>
+        <script src="Scripts/checkout.js"></script>
+        <script src="js/poo.js"></script>
+    </body>
+</html>
